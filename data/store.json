@@ -1,0 +1,1041 @@
+{
+  "adminCredentialHash": null,
+  "users": [
+    {
+      "id": "user-owner-1",
+      "name": "Ananya Deshmukh",
+      "email": "ananya@rewear.demo",
+      "passwordHash": "",
+      "role": "USER",
+      "phone": "+91 98201 44120",
+      "city": "Mumbai",
+      "address": "14 Bandra West, Pali Hill, Mumbai 400050",
+      "isDemo": true,
+      "createdAt": "2026-11-12T09:15:00Z"
+    },
+    {
+      "id": "user-shop-1",
+      "name": "Meera Kulkarni",
+      "email": "meera@velvetloop.demo",
+      "passwordHash": "",
+      "role": "SHOPKEEPER",
+      "phone": "+91 98204 88310",
+      "city": "Mumbai",
+      "address": "28 Kala Ghoda Lane, Fort, Mumbai 400001",
+      "isDemo": true,
+      "createdAt": "2026-10-08T11:30:00Z"
+    },
+    {
+      "id": "user-shop-2",
+      "name": "Kabir Nair",
+      "email": "kabir@threadloom.demo",
+      "passwordHash": "",
+      "role": "SHOPKEEPER",
+      "phone": "+91 99001 55219",
+      "city": "Bengaluru",
+      "address": "72 Indiranagar 12th Main, Bengaluru 560038",
+      "isDemo": true,
+      "createdAt": "2026-10-15T14:00:00Z"
+    },
+    {
+      "id": "user-shop-3",
+      "name": "Devika Rao",
+      "email": "devika@archiveedit.demo",
+      "passwordHash": "",
+      "role": "SHOPKEEPER",
+      "phone": "+91 98450 72341",
+      "city": "Pune",
+      "address": "9 Koregaon Park, Lane 6, Pune 411001",
+      "isDemo": true,
+      "createdAt": "2026-12-18T10:10:00Z"
+    },
+    {
+      "id": "user-ngo-1",
+      "name": "Priya Menon",
+      "email": "priya@ashawarmth.demo",
+      "passwordHash": "",
+      "role": "NGO",
+      "phone": "+91 98111 29044",
+      "city": "Delhi",
+      "address": "45 Lodhi Institutional Area, New Delhi 110003",
+      "isDemo": true,
+      "createdAt": "2026-09-20T08:45:00Z"
+    },
+    {
+      "id": "user-ngo-2",
+      "name": "Rohan Joshi",
+      "email": "rohan@udaanhome.demo",
+      "passwordHash": "",
+      "role": "NGO",
+      "phone": "+91 97654 11890",
+      "city": "Mumbai",
+      "address": "102 Chembur East, Mumbai 400071",
+      "isDemo": true,
+      "createdAt": "2026-10-02T12:20:00Z"
+    },
+    {
+      "id": "user-ngo-3",
+      "name": "Farah Siddiqui",
+      "email": "farah@saanjhshelter.demo",
+      "passwordHash": "",
+      "role": "NGO",
+      "phone": "+91 98290 33118",
+      "city": "Jaipur",
+      "address": "18 C-Scheme, Ashok Nagar, Jaipur 302001",
+      "isDemo": true,
+      "createdAt": "2026-12-20T15:00:00Z"
+    }
+  ],
+  "shopkeepers": [
+    {
+      "id": "shop-1",
+      "userId": "user-shop-1",
+      "shopName": "Velvet Loop Boutique",
+      "description": "Curated vintage boutique specializing in heirloom silk sarees, handloom drapes, and tailored blazers with same-week home pickup across Mumbai.",
+      "city": "Mumbai",
+      "neighborhood": "Kala Ghoda",
+      "preferredCategories": [
+        "Saree & Ethnic",
+        "Outerwear",
+        "Tailored"
+      ],
+      "minConditionScore": 7,
+      "maxBudgetInr": 18000,
+      "isVerified": true,
+      "rating": 4.9,
+      "completedAcquisitions": 142,
+      "gstNumber": "27AABCV4920E1Z5"
+    },
+    {
+      "id": "shop-2",
+      "userId": "user-shop-2",
+      "shopName": "Thread & Loom Thrift",
+      "description": "Modern circular apparel house sourcing quality denim, natural wool knitwear, and breathable linen staples for conscious urban wardrobes.",
+      "city": "Bengaluru",
+      "neighborhood": "Indiranagar",
+      "preferredCategories": [
+        "Denim",
+        "Knitwear",
+        "Casual Wear",
+        "Outerwear"
+      ],
+      "minConditionScore": 6,
+      "maxBudgetInr": 9500,
+      "isVerified": true,
+      "rating": 4.8,
+      "completedAcquisitions": 218,
+      "gstNumber": "29AABCT8821K1Z9"
+    },
+    {
+      "id": "shop-3",
+      "userId": "user-shop-3",
+      "shopName": "The Archive Edit",
+      "description": "Independent consignment studio curating minimalist Indian craftwear and natural fiber workwear.",
+      "city": "Pune",
+      "neighborhood": "Koregaon Park",
+      "preferredCategories": [
+        "Saree & Ethnic",
+        "Casual Wear",
+        "Tailored"
+      ],
+      "minConditionScore": 7,
+      "maxBudgetInr": 12000,
+      "isVerified": false,
+      "rating": 4.7,
+      "completedAcquisitions": 14,
+      "gstNumber": "27AABCA9144P1Z2"
+    }
+  ],
+  "ngos": [
+    {
+      "id": "ngo-1",
+      "userId": "user-ngo-1",
+      "orgName": "Asha Warmth Shelter",
+      "regNumber": "NGO-DL-2019-4821",
+      "city": "Delhi",
+      "description": "Night shelter and family support center providing seasonal clothing, woolens, and dignified work attire to urban families.",
+      "focusArea": "Winter Relief & Family Care",
+      "isVerified": true,
+      "acceptedDonations": 486
+    },
+    {
+      "id": "ngo-2",
+      "userId": "user-ngo-2",
+      "orgName": "Udaan Children’s Home",
+      "regNumber": "NGO-MH-2021-7712",
+      "city": "Mumbai",
+      "description": "Residential care and learning home serving youth aged 6–18 with everyday schoolwear, cotton kurtas, and durable denim.",
+      "focusArea": "Youth Education & Essentials",
+      "isVerified": true,
+      "acceptedDonations": 329
+    },
+    {
+      "id": "ngo-3",
+      "userId": "user-ngo-3",
+      "orgName": "Saanjh Women’s Collective",
+      "regNumber": "NGO-RJ-2023-1904",
+      "city": "Jaipur",
+      "description": "Grassroots textile cooperative collecting donated sarees and cotton yardage to train women artisans in upcycled homeware.",
+      "focusArea": "Artisan Livelihoods",
+      "isVerified": false,
+      "acceptedDonations": 42
+    }
+  ],
+  "wishlists": [
+    {
+      "id": "wish-1",
+      "ngoId": "ngo-1",
+      "title": "Winter Wool Sweaters & Warm Layers",
+      "category": "Knitwear",
+      "sizeRange": "M – XL",
+      "quantityNeeded": 25,
+      "quantityFulfilled": 16,
+      "urgency": "URGENT",
+      "notes": "Clean merino, wool, or fleece pullovers needed before peak January cold wave.",
+      "createdAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "wish-2",
+      "ngoId": "ngo-1",
+      "title": "Formal Blazers for Job Interviews",
+      "category": "Tailored",
+      "sizeRange": "S – L",
+      "quantityNeeded": 15,
+      "quantityFulfilled": 9,
+      "urgency": "HIGH",
+      "notes": "Neutral-tone blazers supporting our youth placement readiness workshop.",
+      "createdAt": "2026-12-05T10:00:00Z"
+    },
+    {
+      "id": "wish-3",
+      "ngoId": "ngo-2",
+      "title": "Breathable Cotton Kurtas & Shirts",
+      "category": "Saree & Ethnic",
+      "sizeRange": "XS – M",
+      "quantityNeeded": 30,
+      "quantityFulfilled": 18,
+      "urgency": "HIGH",
+      "notes": "Soft everyday cotton garments suitable for festive gatherings and school events.",
+      "createdAt": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "wish-4",
+      "ngoId": "ngo-2",
+      "title": "Durable Denim Jackets for Teens",
+      "category": "Denim",
+      "sizeRange": "S – L",
+      "quantityNeeded": 20,
+      "quantityFulfilled": 11,
+      "urgency": "STANDARD",
+      "notes": "All-weather layering jackets for older students commuting to college.",
+      "createdAt": "2026-12-10T14:30:00Z"
+    }
+  ],
+  "garments": [
+    {
+      "id": "garm-1",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ananya Deshmukh",
+      "title": "Emerald Banarasi Silk Saree",
+      "description": "Handwoven emerald green pure Banarasi silk saree featuring antique gold paisley zari borders. Worn twice for family weddings and dry-cleaned professionally.",
+      "category": "Saree & Ethnic",
+      "brand": "Kashi Handloom Guild",
+      "size": "Free Size (5.5m)",
+      "fabric": "Pure Mulberry Silk",
+      "color": "Emerald Green",
+      "city": "Mumbai",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/garment_silk_saree_1798262800514.jpg"
+      ],
+      "estimatedMinPrice": 550,
+      "estimatedMaxPrice": 700,
+      "askingPrice": 690,
+      "chosenPathway": "SHOPKEEPER_AUCTION",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 4200,
+      "co2SavedKg": 14.5,
+      "aiAnalysis": {
+        "id": "ai-1",
+        "garmentId": "garm-1",
+        "suggestedPriceMin": 550,
+        "suggestedPriceMax": 700,
+        "fabricGuess": "Pure Mulberry Silk with Zari Weave",
+        "conditionScore": 9,
+        "conditionNotes": "Crisp folds with intact zari border, minimal crease wear, zero visible snags.",
+        "color": "Emerald Green",
+        "category": "Saree & Ethnic",
+        "sustainabilityScore": 96,
+        "waterSavedLiters": 4200,
+        "co2SavedKg": 14.5,
+        "suggestedPathway": "SHOPKEEPER_AUCTION",
+        "pathwayReason": "High resale liquidity among curated ethnic boutiques due to pure silk zari craftsmanship.",
+        "restyleIdeas": [
+          {
+            "title": "Structured Nehru Jacket & Palazzos",
+            "summary": "Use the main emerald drape for wide-leg trousers and frame the zari pallu across a tailored jacket lapel.",
+            "difficulty": "Master Tailor",
+            "estimatedTailorCostInr": 1800,
+            "materials": [
+              "Cotton voile lining",
+              "6 antique brass buttons",
+              "Interfacing canvas"
+            ],
+            "steps": [
+              "Separate the 1m zari pallu cleanly",
+              "Cut ankle-length palazzo panels from the body",
+              "Construct a sleeveless bandhgala jacket using the bordered silk"
+            ]
+          },
+          {
+            "title": "Festive Pleated Midi Skirt",
+            "summary": "Transform the bordered length into a box-pleated evening skirt paired with a plain ivory shirt.",
+            "difficulty": "Intermediate",
+            "estimatedTailorCostInr": 950,
+            "materials": [
+              "Concealed side zipper",
+              "Cotton waistband backing"
+            ],
+            "steps": [
+              "Preserve the lower zari hem intact",
+              "Form uniform 2-inch box pleats around waist",
+              "Add a firm waistband and side pocket"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-18T11:00:00Z"
+      },
+      "createdAt": "2026-12-18T11:00:00Z"
+    },
+    {
+      "id": "garm-2",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ananya Deshmukh",
+      "title": "Vintage Raw Selvedge Denim Jacket",
+      "description": "Heavyweight 14oz indigo denim trucker jacket with copper rivets and warm caramel contrast stitching. Nicely softened at the cuffs with deep indigo saturation.",
+      "category": "Denim",
+      "brand": "Heritage Mill Co.",
+      "size": "M",
+      "fabric": "100% Cotton Denim",
+      "color": "Deep Indigo",
+      "city": "Mumbai",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/garment_denim_jacket_1798262800598.jpg"
+      ],
+      "estimatedMinPrice": 480,
+      "estimatedMaxPrice": 650,
+      "askingPrice": 580,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 3780,
+      "co2SavedKg": 11.2,
+      "aiAnalysis": {
+        "id": "ai-2",
+        "garmentId": "garm-2",
+        "suggestedPriceMin": 480,
+        "suggestedPriceMax": 650,
+        "fabricGuess": "14oz Raw Cotton Twill Denim",
+        "conditionScore": 8,
+        "conditionNotes": "Even indigo dye retention, sturdy copper hardware, clean collar lining.",
+        "color": "Deep Indigo",
+        "category": "Denim",
+        "sustainabilityScore": 92,
+        "waterSavedLiters": 3780,
+        "co2SavedKg": 11.2,
+        "suggestedPathway": "SELL_P2P",
+        "pathwayReason": "Strong direct buyer demand for durable mid-weight selvedge trucker jackets.",
+        "restyleIdeas": [
+          {
+            "title": "Sashiko Embroidered Utility Coat",
+            "summary": "Add geometric ivory running-stitch mending patterns across the chest pockets and yoke.",
+            "difficulty": "Easy",
+            "estimatedTailorCostInr": 650,
+            "materials": [
+              "Cream sashiko cotton thread",
+              "Hand sewing needles",
+              "Scrap indigo patches"
+            ],
+            "steps": [
+              "Chalk parallel grid lines over chest flap",
+              "Back weak spots with cotton scrap",
+              "Stitch slow even running patterns"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-19T14:20:00Z"
+      },
+      "createdAt": "2026-12-19T14:20:00Z"
+    },
+    {
+      "id": "garm-3",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ananya Deshmukh",
+      "title": "Oatmeal Organic Linen Blazer",
+      "description": "Single-breasted unlined summer blazer tailored from Belgian flax linen with natural horn buttons. Breathable drape suited for work or travel.",
+      "category": "Tailored",
+      "brand": "Atelier North",
+      "size": "L",
+      "fabric": "100% Organic Linen",
+      "color": "Oatmeal",
+      "city": "Bengaluru",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/garment_linen_blazer_1798262800942.jpg"
+      ],
+      "estimatedMinPrice": 520,
+      "estimatedMaxPrice": 700,
+      "askingPrice": 650,
+      "chosenPathway": "SHOPKEEPER_AUCTION",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2450,
+      "co2SavedKg": 8.6,
+      "aiAnalysis": {
+        "id": "ai-3",
+        "garmentId": "garm-3",
+        "suggestedPriceMin": 520,
+        "suggestedPriceMax": 700,
+        "fabricGuess": "Medium-Weight Organic Flax Linen",
+        "conditionScore": 9,
+        "conditionNotes": "Structured lapels hold shape cleanly, all four cuff horn buttons intact.",
+        "color": "Oatmeal",
+        "category": "Tailored",
+        "sustainabilityScore": 94,
+        "waterSavedLiters": 2450,
+        "co2SavedKg": 8.6,
+        "suggestedPathway": "SHOPKEEPER_AUCTION",
+        "pathwayReason": "Partner thrift boutiques actively bid on neutral unlined linen tailoring.",
+        "restyleIdeas": [
+          {
+            "title": "Cropped Boxy Summer Jacket",
+            "summary": "Trim 5 inches from the hem and replace sleeves with rolled three-quarter cuffs.",
+            "difficulty": "Intermediate",
+            "estimatedTailorCostInr": 750,
+            "materials": [
+              "Matching oatmeal cotton bias tape"
+            ],
+            "steps": [
+              "Mark crop line at high hip",
+              "Bind raw inner edge neatly with bias tape",
+              "Press notch lapels flat"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-20T09:10:00Z"
+      },
+      "createdAt": "2026-12-20T09:10:00Z"
+    },
+    {
+      "id": "garm-4",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ananya Deshmukh",
+      "title": "Sage Merino Cable-Knit Sweater",
+      "description": "Soft heritage cable-knit crewneck spun from pure merino wool in a muted sage tone. Ideal for brisk winter evenings and layering.",
+      "category": "Knitwear",
+      "brand": "Highland Woolens",
+      "size": "L",
+      "fabric": "100% Merino Wool",
+      "color": "Sage Green",
+      "city": "Delhi",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/garment_wool_sweater_1798262800754.jpg"
+      ],
+      "estimatedMinPrice": 360,
+      "estimatedMaxPrice": 520,
+      "askingPrice": 420,
+      "chosenPathway": "DONATE",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 3100,
+      "co2SavedKg": 13.4,
+      "aiAnalysis": {
+        "id": "ai-4",
+        "garmentId": "garm-4",
+        "suggestedPriceMin": 360,
+        "suggestedPriceMax": 520,
+        "fabricGuess": "Pure Merino Cable Knit",
+        "conditionScore": 8,
+        "conditionNotes": "Rich lofty stitch definition, minor natural fuzz at underarms, no holes.",
+        "color": "Sage Green",
+        "category": "Knitwear",
+        "sustainabilityScore": 95,
+        "waterSavedLiters": 3100,
+        "co2SavedKg": 13.4,
+        "suggestedPathway": "DONATE",
+        "pathwayReason": "Directly matches Asha Warmth Shelter’s urgent January winter knitwear wishlist.",
+        "restyleIdeas": [],
+        "createdAt": "2026-12-21T16:45:00Z"
+      },
+      "createdAt": "2026-12-21T16:45:00Z"
+    },
+    {
+      "id": "garm-5",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ananya Deshmukh",
+      "title": "Hand-Block Printed Cotton Kurta",
+      "description": "Artisanal ivory mulmul cotton kurta patterned with delicate indigo and olive botanical block prints and carved coconut shell buttons.",
+      "category": "Saree & Ethnic",
+      "brand": "Sanganer Looms",
+      "size": "S",
+      "fabric": "Hand-Spun Cotton",
+      "color": "Ivory & Indigo",
+      "city": "Mumbai",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/garment_floral_kurta_1798262800009.jpg"
+      ],
+      "estimatedMinPrice": 320,
+      "estimatedMaxPrice": 460,
+      "askingPrice": 390,
+      "chosenPathway": "RESTYLE",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2700,
+      "co2SavedKg": 6.8,
+      "aiAnalysis": {
+        "id": "ai-5",
+        "garmentId": "garm-5",
+        "suggestedPriceMin": 320,
+        "suggestedPriceMax": 460,
+        "fabricGuess": "Breathable Hand-Block Mulmul Cotton",
+        "conditionScore": 9,
+        "conditionNotes": "Crisp natural indigo pigments, intact placket buttons, soft hand feel.",
+        "color": "Ivory & Indigo",
+        "category": "Saree & Ethnic",
+        "sustainabilityScore": 93,
+        "waterSavedLiters": 2700,
+        "co2SavedKg": 6.8,
+        "suggestedPathway": "RESTYLE",
+        "pathwayReason": "Delicate botanical cotton panels adapt effortlessly into breezy co-ord shirts or scarves.",
+        "restyleIdeas": [
+          {
+            "title": "Relaxed Resort Camp-Collar Shirt",
+            "summary": "Shorten the kurta hem and open the mandarin neckline into a modern boxy shirt.",
+            "difficulty": "Easy",
+            "estimatedTailorCostInr": 450,
+            "materials": [
+              "Existing coconut buttons",
+              "Cotton matching thread"
+            ],
+            "steps": [
+              "Crop kurta length to mid-hip",
+              "Hem side slits with French seams",
+              "Re-press collar into a soft open lapel"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-22T12:15:00Z"
+      },
+      "createdAt": "2026-12-22T12:15:00Z"
+    },
+    {
+      "id": "garm-6",
+      "ownerId": "user-owner-1",
+      "ownerName": "Priya Sharma",
+      "title": "Striped Sage Cotton-Linen Top",
+      "description": "Gently worn button-front boxy top in soft ivory and sage stripes. Breathable for summer office or weekend wear.",
+      "category": "Female Tops",
+      "brand": "Fabindia",
+      "size": "S",
+      "fabric": "Cotton Linen",
+      "color": "Ivory & Sage",
+      "city": "Pune",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_womens_linen_top_1798268788202.jpg"
+      ],
+      "estimatedMinPrice": 280,
+      "estimatedMaxPrice": 400,
+      "askingPrice": 350,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1850,
+      "co2SavedKg": 4.2,
+      "createdAt": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "garm-7",
+      "ownerId": "user-owner-1",
+      "ownerName": "Sneha Joshi",
+      "title": "Terracotta Floral Ruffle Blouse",
+      "description": "Soft V-neck flutter sleeve cotton top with subtle cream floral print. Freshly laundered, zero fading or pulls.",
+      "category": "Female Tops",
+      "brand": "Westside",
+      "size": "M",
+      "fabric": "100% Cotton",
+      "color": "Terracotta",
+      "city": "Mumbai",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_womens_floral_blouse_1798268789171.jpg"
+      ],
+      "estimatedMinPrice": 220,
+      "estimatedMaxPrice": 320,
+      "askingPrice": 280,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1620,
+      "co2SavedKg": 3.8,
+      "createdAt": "2026-12-23T09:15:00Z"
+    },
+    {
+      "id": "garm-8",
+      "ownerId": "user-owner-1",
+      "ownerName": "Kavita Menon",
+      "title": "Relaxed Ivory Button-Down Top",
+      "description": "Minimalist short-sleeve everyday blouse with rolled cuffs and wooden buttons. Great condition for daily styling.",
+      "category": "Female Tops",
+      "brand": "Vero Moda",
+      "size": "L",
+      "fabric": "Linen Blend",
+      "color": "Off-White",
+      "city": "Kochi",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_womens_linen_top_1798268788202.jpg"
+      ],
+      "estimatedMinPrice": 240,
+      "estimatedMaxPrice": 360,
+      "askingPrice": 300,
+      "chosenPathway": "SHOPKEEPER_AUCTION",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1740,
+      "co2SavedKg": 4,
+      "createdAt": "2026-12-23T09:30:00Z"
+    },
+    {
+      "id": "garm-9",
+      "ownerId": "user-owner-1",
+      "ownerName": "Ritika Verma",
+      "title": "Printed Peasant Cotton Summer Top",
+      "description": "Lightweight airy block-floral top ideal for hot weather and casual jeans. Worn only 3–4 times.",
+      "category": "Female Tops",
+      "brand": "Biba",
+      "size": "S",
+      "fabric": "Mulmul Cotton",
+      "color": "Rust & Cream",
+      "city": "Bengaluru",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_womens_floral_blouse_1798268789171.jpg"
+      ],
+      "estimatedMinPrice": 200,
+      "estimatedMaxPrice": 300,
+      "askingPrice": 250,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1500,
+      "co2SavedKg": 3.5,
+      "createdAt": "2026-12-23T09:45:00Z"
+    },
+    {
+      "id": "garm-10",
+      "ownerId": "user-owner-1",
+      "ownerName": "Nisha Patel",
+      "title": "Kids Striped Tee & Denim Overalls",
+      "description": "Adorable soft cotton striped t-shirt paired with adjustable light-wash denim dungarees. Gently outgrown, super clean.",
+      "category": "Kids Wear",
+      "brand": "H&M Kids",
+      "size": "4–5 Yrs",
+      "fabric": "Cotton & Soft Denim",
+      "color": "Blue & Cream",
+      "city": "Surat",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_kids_denim_set_1798268791798.jpg"
+      ],
+      "estimatedMinPrice": 350,
+      "estimatedMaxPrice": 520,
+      "askingPrice": 450,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2100,
+      "co2SavedKg": 5.1,
+      "createdAt": "2026-12-23T10:00:00Z"
+    },
+    {
+      "id": "garm-11",
+      "ownerId": "user-owner-1",
+      "ownerName": "Meera Nair",
+      "title": "Mustard Floral Kids Cotton Frock",
+      "description": "Cheerful flutter-sleeve cotton dress with delicate white floral print and wooden back buttons. Ready for summer play.",
+      "category": "Kids Wear",
+      "brand": "Hopscotch",
+      "size": "3–4 Yrs",
+      "fabric": "100% Pure Cotton",
+      "color": "Mustard Yellow",
+      "city": "Mumbai",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_kids_cotton_frock_1798268789215.jpg"
+      ],
+      "estimatedMinPrice": 200,
+      "estimatedMaxPrice": 300,
+      "askingPrice": 240,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1400,
+      "co2SavedKg": 3.1,
+      "createdAt": "2026-12-23T10:15:00Z"
+    },
+    {
+      "id": "garm-12",
+      "ownerId": "user-owner-1",
+      "ownerName": "Farhana Siddiqui",
+      "title": "Kids Terracotta Knit Hoodie & Joggers",
+      "description": "Cozy cotton knit pullover hoodie matched with soft grey fleece joggers. Warm, durable, and washed cleanly.",
+      "category": "Kids Wear",
+      "brand": "Max Kids",
+      "size": "6–7 Yrs",
+      "fabric": "Knitted Cotton Fleece",
+      "color": "Terracotta & Grey",
+      "city": "Lucknow",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_kids_hoodie_sweater_1798268808594.jpg"
+      ],
+      "estimatedMinPrice": 360,
+      "estimatedMaxPrice": 540,
+      "askingPrice": 480,
+      "chosenPathway": "SHOPKEEPER_AUCTION",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2250,
+      "co2SavedKg": 5.8,
+      "createdAt": "2026-12-23T10:30:00Z"
+    },
+    {
+      "id": "garm-13",
+      "ownerId": "user-owner-1",
+      "ownerName": "Rajeshwari Rao",
+      "title": "Toddler Soft Cotton Play Dress",
+      "description": "Lightweight printed cotton frock with roomy skirt for everyday comfort. No stains or loose seams.",
+      "category": "Kids Wear",
+      "brand": "Mothercare",
+      "size": "2–3 Yrs",
+      "fabric": "Soft Cotton",
+      "color": "Warm Yellow",
+      "city": "Hyderabad",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_kids_cotton_frock_1798268789215.jpg"
+      ],
+      "estimatedMinPrice": 200,
+      "estimatedMaxPrice": 280,
+      "askingPrice": 220,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1300,
+      "co2SavedKg": 2.9,
+      "createdAt": "2026-12-23T10:45:00Z"
+    },
+    {
+      "id": "garm-14",
+      "ownerId": "user-owner-1",
+      "ownerName": "Arjun Mehta",
+      "title": "Men Olive Organic Cotton Crew Tee",
+      "description": "Classic regular-fit crew-neck t-shirt in breathable washed olive jersey. Minimal wear, holds collar shape nicely.",
+      "category": "Men T-Shirts",
+      "brand": "Uniqlo",
+      "size": "L",
+      "fabric": "100% Organic Cotton",
+      "color": "Olive Green",
+      "city": "Mumbai",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_cotton_tshirt_1798268790126.jpg"
+      ],
+      "estimatedMinPrice": 200,
+      "estimatedMaxPrice": 300,
+      "askingPrice": 250,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1650,
+      "co2SavedKg": 3.7,
+      "createdAt": "2026-12-23T11:00:00Z"
+    },
+    {
+      "id": "garm-15",
+      "ownerId": "user-owner-1",
+      "ownerName": "Karan Malhotra",
+      "title": "Men Navy Striped Cotton Polo T-Shirt",
+      "description": "Crisp pique knit polo t-shirt with navy and ivory horizontal stripes. Smart casual staple for office or outings.",
+      "category": "Men T-Shirts",
+      "brand": "U.S. Polo Assn.",
+      "size": "M",
+      "fabric": "Pique Cotton",
+      "color": "Navy & Cream",
+      "city": "Chandigarh",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_striped_polo_1798268805744.jpg"
+      ],
+      "estimatedMinPrice": 280,
+      "estimatedMaxPrice": 440,
+      "askingPrice": 380,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1920,
+      "co2SavedKg": 4.5,
+      "createdAt": "2026-12-23T11:15:00Z"
+    },
+    {
+      "id": "garm-16",
+      "ownerId": "user-owner-1",
+      "ownerName": "Rohan Kulkarni",
+      "title": "Men Moss Heavyweight Basic Tee",
+      "description": "Soft pre-shrunk everyday cotton t-shirt, ideal for layering under denim jackets or solo casual wear.",
+      "category": "Men T-Shirts",
+      "brand": "Zara Man",
+      "size": "M",
+      "fabric": "Combed Cotton",
+      "color": "Moss Green",
+      "city": "Bengaluru",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_cotton_tshirt_1798268790126.jpg"
+      ],
+      "estimatedMinPrice": 200,
+      "estimatedMaxPrice": 270,
+      "askingPrice": 220,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 1550,
+      "co2SavedKg": 3.4,
+      "createdAt": "2026-12-23T11:30:00Z"
+    },
+    {
+      "id": "garm-17",
+      "ownerId": "user-owner-1",
+      "ownerName": "Devansh Chatterjee",
+      "title": "Men Classic Collar Striped Tee",
+      "description": "Soft two-button striped collar t-shirt with reinforced cuffs. Zero color bleed, lightly worn.",
+      "category": "Men T-Shirts",
+      "brand": "Marks & Spencer",
+      "size": "XL",
+      "fabric": "100% Cotton",
+      "color": "Navy Stripe",
+      "city": "Delhi",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_striped_polo_1798268805744.jpg"
+      ],
+      "estimatedMinPrice": 300,
+      "estimatedMaxPrice": 460,
+      "askingPrice": 420,
+      "chosenPathway": "SHOPKEEPER_AUCTION",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2000,
+      "co2SavedKg": 4.8,
+      "createdAt": "2026-12-23T11:45:00Z"
+    },
+    {
+      "id": "garm-18",
+      "ownerId": "user-owner-1",
+      "ownerName": "Vikram Rathore",
+      "title": "Men Khaki Slim Cotton Chino Pants",
+      "description": "Cleanly tailored beige cotton twill chinos with sturdy zip fly and neat seams. Ready for office or smart casual wear.",
+      "category": "Pants & Trousers",
+      "brand": "Allen Solly",
+      "size": "32",
+      "fabric": "Cotton Twill",
+      "color": "Khaki Beige",
+      "city": "Jaipur",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_chino_pants_1798268788901.jpg"
+      ],
+      "estimatedMinPrice": 420,
+      "estimatedMaxPrice": 600,
+      "askingPrice": 520,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2600,
+      "co2SavedKg": 7.2,
+      "createdAt": "2026-12-23T12:00:00Z"
+    },
+    {
+      "id": "garm-19",
+      "ownerId": "user-owner-1",
+      "ownerName": "Divya Iyer",
+      "title": "Women Straight-Fit Blue Denim Jeans",
+      "description": "Comfortable mid-rise straight-leg cotton denim jeans in light vintage wash. Soft feel with intact hardware.",
+      "category": "Pants & Trousers",
+      "brand": "Levi’s",
+      "size": "28",
+      "fabric": "Cotton Denim",
+      "color": "Light Blue",
+      "city": "Chennai",
+      "conditionScore": 9,
+      "imageUrls": [
+        "/src/assets/images/cloth_womens_denim_jeans_1798268809595.jpg"
+      ],
+      "estimatedMinPrice": 480,
+      "estimatedMaxPrice": 680,
+      "askingPrice": 590,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 3400,
+      "co2SavedKg": 9.8,
+      "createdAt": "2026-12-23T12:15:00Z"
+    },
+    {
+      "id": "garm-20",
+      "ownerId": "user-owner-1",
+      "ownerName": "Imran Qureshi",
+      "title": "Men Charcoal Everyday Cotton Pants",
+      "description": "Versatile slim-tapered charcoal trousers in soft breathable cotton blend. Zero pilling, freshly pressed.",
+      "category": "Pants & Trousers",
+      "brand": "Louis Philippe",
+      "size": "34",
+      "fabric": "Cotton Blend",
+      "color": "Charcoal Grey",
+      "city": "Mumbai",
+      "conditionScore": 8,
+      "imageUrls": [
+        "/src/assets/images/cloth_mens_chino_pants_1798268788901.jpg"
+      ],
+      "estimatedMinPrice": 450,
+      "estimatedMaxPrice": 650,
+      "askingPrice": 550,
+      "chosenPathway": "SELL_P2P",
+      "status": "AVAILABLE",
+      "waterSavedLiters": 2750,
+      "co2SavedKg": 7.5,
+      "createdAt": "2026-12-23T12:30:00Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-1",
+      "garmentId": "garm-1",
+      "shopkeeperId": "shop-1",
+      "shopName": "Velvet Loop Boutique",
+      "shopCity": "Mumbai",
+      "shopRating": 4.9,
+      "shopVerified": true,
+      "offerAmount": 5400,
+      "offerType": "CASH",
+      "pickupOption": "HOME_PICKUP",
+      "message": "Beautiful antique zari weave. We can arrange courier pickup from Bandra West tomorrow afternoon.",
+      "status": "PENDING",
+      "createdAt": "2026-12-22T10:00:00Z"
+    },
+    {
+      "id": "offer-2",
+      "garmentId": "garm-1",
+      "shopkeeperId": "shop-2",
+      "shopName": "Thread & Loom Thrift",
+      "shopCity": "Bengaluru",
+      "shopRating": 4.8,
+      "shopVerified": true,
+      "offerAmount": 5900,
+      "offerType": "STORE_CREDIT",
+      "pickupOption": "HOME_PICKUP",
+      "message": "Higher store credit offer usable across our entire curated archive of silk and linen essentials.",
+      "status": "PENDING",
+      "createdAt": "2026-12-23T08:30:00Z"
+    },
+    {
+      "id": "offer-3",
+      "garmentId": "garm-3",
+      "shopkeeperId": "shop-2",
+      "shopName": "Thread & Loom Thrift",
+      "shopCity": "Bengaluru",
+      "shopRating": 4.8,
+      "shopVerified": true,
+      "offerAmount": 3150,
+      "offerType": "CASH",
+      "pickupOption": "HOME_PICKUP",
+      "message": "Ideal match for our Indiranagar linen capsule. Ready for immediate bank transfer upon inspection.",
+      "status": "PENDING",
+      "createdAt": "2026-12-23T14:15:00Z"
+    }
+  ],
+  "donations": [
+    {
+      "id": "don-1",
+      "garmentId": "garm-4",
+      "garmentTitle": "Sage Merino Cable-Knit Sweater",
+      "donorId": "user-owner-1",
+      "donorName": "Ananya Deshmukh",
+      "ngoId": "ngo-1",
+      "ngoName": "Asha Warmth Shelter",
+      "wishlistId": "wish-1",
+      "wishlistTitle": "Winter Wool Sweaters & Warm Layers",
+      "pickupDate": "2026-12-28",
+      "pickupAddress": "14 Bandra West, Pali Hill, Mumbai 400050",
+      "status": "APPROVED",
+      "notes": "Freshly washed and folded in breathable cotton bag.",
+      "createdAt": "2026-12-22T18:00:00Z"
+    }
+  ],
+  "tailors": [
+    {
+      "id": "tailor-1",
+      "name": "Savita Shinde",
+      "studioName": "Kala Stitch Atelier",
+      "specialty": "Saree Upcycling",
+      "city": "Mumbai",
+      "rating": 4.9,
+      "startingPriceInr": 850,
+      "turnaroundDays": 6,
+      "contactInfo": "+91 98203 11402",
+      "bio": "Specializes in turning heirloom Banarasi and Kanjivaram sarees into contemporary jackets, skirts, and structured separates."
+    },
+    {
+      "id": "tailor-2",
+      "name": "Imran Qureshi",
+      "studioName": "Indigo Mend & Co.",
+      "specialty": "Denim Alterations",
+      "city": "Bengaluru",
+      "rating": 4.8,
+      "startingPriceInr": 550,
+      "turnaroundDays": 4,
+      "contactInfo": "+91 99004 88123",
+      "bio": "Chain-stitch hemming, Japanese sashiko visible mending, and bespoke patchwork outerwear crafted from vintage denim."
+    },
+    {
+      "id": "tailor-3",
+      "name": "Lakshmi Iyer",
+      "studioName": "Weave Again Studio",
+      "specialty": "Tailoring & Cropping",
+      "city": "Mumbai",
+      "rating": 4.7,
+      "startingPriceInr": 600,
+      "turnaroundDays": 3,
+      "contactInfo": "+91 98192 44019",
+      "bio": "Minimalist alterations focused on linen blazers, modern boxy shirt re-cuts, and invisible seam repairs."
+    },
+    {
+      "id": "tailor-4",
+      "name": "Mahesh Verma",
+      "studioName": "Rang Natural Dye Lab",
+      "specialty": "Natural Dye & Repair",
+      "city": "Jaipur",
+      "rating": 4.9,
+      "startingPriceInr": 700,
+      "turnaroundDays": 7,
+      "contactInfo": "+91 98291 66702",
+      "bio": "Botanical indigo, pomegranate, and madder root over-dyeing to refresh faded cotton kurtas and linen staples."
+    }
+  ],
+  "restyleBookings": [],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-owner-1",
+      "title": "New offer on Emerald Banarasi Silk Saree",
+      "message": "Thread & Loom Thrift submitted a ₹5,900 store credit offer with free home pickup.",
+      "isRead": false,
+      "createdAt": "2026-12-23T08:30:00Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-owner-1",
+      "title": "Donation approved by Asha Warmth Shelter",
+      "message": "Your Sage Merino Cable-Knit Sweater is approved for pickup on Dec 28.",
+      "isRead": false,
+      "createdAt": "2026-12-22T19:10:00Z"
+    }
+  ],
+  "orders": []
+}

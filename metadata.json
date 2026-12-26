@@ -1,0 +1,6 @@
+{
+  "name": "ReWear AI",
+  "description": "Circular-fashion marketplace where one garment upload unlocks peer resale, competitive partner shop offers, verified NGO donations, and AI restyling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
